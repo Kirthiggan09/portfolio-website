@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.sites-runtime/
+.vinext/
+.cloudflare/
+.wrangler/
+*.log
+.DS_Store
+.env
+.env.*
+.next/
+_site/
+next-env.d.ts
